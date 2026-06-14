@@ -1,0 +1,26 @@
+# flyctl launch added from .gitignore
+**\bin
+**\obj
+packages
+**\riderModule.iml
+_ReSharper.Caches
+
+# Environment files with secrets
+.env
+.env.*
+
+# flyctl launch added from .idea\.idea.LudoMarket\.idea\.gitignore
+# Default ignored files
+.idea\.idea.LudoMarket\.idea\shelf
+.idea\.idea.LudoMarket\.idea\workspace.xml
+# Rider ignored files
+.idea\.idea.LudoMarket\.idea\contentModel.xml
+.idea\.idea.LudoMarket\.idea\projectSettingsUpdater.xml
+.idea\.idea.LudoMarket\.idea\modules.xml
+.idea\.idea.LudoMarket\.idea\.idea.LudoMarket.iml
+# Editor-based HTTP Client requests
+.idea\.idea.LudoMarket\.idea\httpRequests
+# Datasource local storage ignored files
+.idea\.idea.LudoMarket\.idea\dataSources
+.idea\.idea.LudoMarket\.idea\dataSources.local.xml
+fly.toml
